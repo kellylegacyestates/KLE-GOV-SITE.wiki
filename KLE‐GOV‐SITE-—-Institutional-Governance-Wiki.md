@@ -1,5 +1,3 @@
-# KLE-GOV-SITE Wiki
-
 OFFICE OF THE FIDUCIARY
 Kelly Legacy Estates
 Kelly Legacy Institute
